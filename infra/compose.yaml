@@ -44,3 +44,11 @@ services:
       retries: 3
 volumes:
   gubia-leads:
+
+# Subred fija en 10.x (norma del homelab): los rangos por defecto estan agotados y una
+# red que cogio 192.168.0.0/20 tiro todas las webs. nginx-proxy entra por el nombre
+# (gubia_default), asi que la subred puede cambiar sin tocarlo.
+networks:
+  default:
+    ipam:
+      config: [{subnet: 10.93.0.0/24}]
