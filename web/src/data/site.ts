@@ -7,6 +7,12 @@ export const site = {
   whatsapp: 'https://wa.me/34711510387',
   linkedin: 'https://www.linkedin.com/in/eduardo-serrano-trenado/',
   github: 'https://github.com/Eduu115',
+  portfolio: 'https://portfolio.eduardoserranotrenado.com',
+  /**
+   * Web personal (eduardoserranotrenado.com, sin el «portfolio.»). Vacía a propósito hasta
+   * que ese dominio responda: con valor, Nosotros la enlaza.
+   */
+  web: '',
   // TODO(edu): dominio canónico cuando gubiadigital.com resuelva
   domainPlaceholder: 'gubiadigital.example',
   /** Rellena esto al pasar a modo empresa. */
