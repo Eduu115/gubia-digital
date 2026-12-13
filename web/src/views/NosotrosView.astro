@@ -68,6 +68,18 @@ const es = lang === 'es';
         <a class="text-verde underline underline-offset-4" href={site.github} rel="noopener">GitHub</a>
       </li>
       <li>
+        <a class="text-verde underline underline-offset-4" href={site.portfolio} rel="noopener">Portfolio</a>
+      </li>
+      {
+        site.web && (
+          <li>
+            <a class="text-verde underline underline-offset-4" href={site.web} rel="noopener">
+              {es ? 'Web personal' : 'Personal website'}
+            </a>
+          </li>
+        )
+      }
+      <li>
         <a class="text-verde underline underline-offset-4" href={`mailto:${site.email}`}>{site.email}</a>
       </li>
     </ul>
