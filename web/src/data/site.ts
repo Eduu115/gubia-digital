@@ -1,7 +1,7 @@
 export const site = {
   name: 'Gubia Digital',
   person: 'Eduardo Serrano',
-  email: 'hola@gubiadigital.com',
+  email: 'hola@gubiadigital.es',
   phoneDisplay: '+34 711 510 387',
   phoneTel: '+34711510387',
   whatsapp: 'https://wa.me/34711510387',
