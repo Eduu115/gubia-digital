@@ -5,7 +5,7 @@ type Dict = Record<string, Record<Lang, string>>;
 
 const uiBase: Dict = {
   'nav.casos': { es: 'Comercios', en: 'Shops' },
-  'nav.proyectos': { es: 'Apps', en: 'Apps' },
+  'nav.proyectos': { es: 'Software', en: 'Software' },
   'nav.nosotros': { es: 'Nosotros', en: 'About' },
   'nav.contacto': { es: 'Contacto', en: 'Contact' },
   'nav.cta': { es: 'Escríbenos', en: 'Write to us' },
@@ -46,7 +46,7 @@ const uiBase: Dict = {
 
   'servicios.title': { es: 'Tipo de trabajo', en: 'Kind of work' },
   'proceso.title': { es: 'Cómo está contado', en: 'How the work is told' },
-  'proyectos.title': { es: 'Apps', en: 'Apps' },
+  'proyectos.title': { es: 'Software', en: 'Software' },
   'faq.title': { es: 'Preguntas frecuentes', en: 'FAQ' },
   'cta.title': { es: 'Escribir a Gubia Digital', en: 'Write to Gubia Digital' },
   'cta.sub': {
