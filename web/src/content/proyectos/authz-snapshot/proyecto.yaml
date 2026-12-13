@@ -1,8 +1,8 @@
 nombre: "authz-snapshot"
 publicar: true
-destacado: false
-orden: 3
-estado: desarrollo
+destacado: true
+orden: 2
+estado: continuo
 tipo: open-source
 tagline:
   es: "Quién puede llamar a cada endpoint, revisado en cada cambio"
