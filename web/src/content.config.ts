@@ -136,7 +136,7 @@ const proyectos = defineCollection({
     publicar: z.boolean(),
     destacado: z.boolean().default(false),
     orden: z.number().default(100),
-    estado: z.enum(['produccion', 'desarrollo', 'pausado', 'archivado']),
+    estado: z.enum(['produccion', 'continuo', 'desarrollo', 'pausado', 'archivado']),
     tipo: z.enum(['producto', 'herramienta', 'experimento', 'open-source']),
     tagline: bilingual,
     rol: bilingual,

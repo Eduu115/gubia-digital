@@ -168,7 +168,7 @@ for (const c of allCasos.slice(0, 3)) {
   siteMode === 'portfolio' && proyectos.length > 0 && (
     <Section tone="verde" id="proyectos">
       <h2 class="font-display text-3xl font-bold text-crema md:text-4xl">{uiT('proyectos.title', lang)}</h2>
-      <div class="mt-10 grid gap-6 md:grid-cols-2">
+      <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {proyectos.map((p) => {
           const slug = proyectoSlug(p);
           const portada = resolveContentImage('proyectos', slug, p.data.portada);
@@ -250,7 +250,7 @@ for (const c of allCasos.slice(0, 3)) {
   siteMode !== 'portfolio' && proyectos.length > 0 && (
     <Section tone="verde" id="proyectos">
       <h2 class="font-display text-3xl font-bold text-crema md:text-4xl">{uiT('proyectos.title', lang)}</h2>
-      <div class="mt-10 grid gap-6 md:grid-cols-2">
+      <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {proyectos.map((p) => {
           const slug = proyectoSlug(p);
           const portada = resolveContentImage('proyectos', slug, p.data.portada);

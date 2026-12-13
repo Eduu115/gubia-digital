@@ -156,6 +156,7 @@ const uiBase: Dict = {
   'servicio.app-a-medida': { es: 'App a medida', en: 'Custom app' },
 
   'estado.produccion': { es: 'En producción', en: 'In production' },
+  'estado.continuo': { es: 'Desarrollo continuo', en: 'Actively developed' },
   'estado.desarrollo': { es: 'En desarrollo', en: 'In development' },
   'estado.pausado': { es: 'Pausado', en: 'Paused' },
   'estado.archivado': { es: 'Archivado', en: 'Archived' },

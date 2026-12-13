@@ -16,7 +16,7 @@ const proyectos = await getPublishedProyectos();
 <BaseLayout lang={lang} title={uiT('nav.proyectos', lang)} description={uiT('proyectos.title', lang)} routeKey="proyectos">
   <Section>
     <h1 class="font-display text-4xl font-bold">{uiT('nav.proyectos', lang)}</h1>
-    <div class="mt-10 grid gap-6 md:grid-cols-2">
+    <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
       {
         proyectos.map((p) => {
           const slug = proyectoSlug(p);
