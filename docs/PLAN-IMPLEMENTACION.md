@@ -264,7 +264,7 @@ Rejilla de `CaseCard`. Filtros por sector y servicio **solo cuando haya ≥ 6 ca
 Índice con `ProjectCard` (portada, nombre, tagline, estado, stack). Detalle: hero con nombre + tagline + estado (En producción / En desarrollo / Pausado), rol, cifras clave (`FigureStat`: «9 microservicios»…), enlaces (web, repo, demo), capturas, narrativa MDX.
 
 ### 7.5 Nosotros (`/nosotros/`)
-Quiénes somos, cómo trabajamos, por qué low cost no significa chapuza. **Sin apellidos, empleador actual ni fotos hasta que Edu lo confirme** (`TODO(edu)`, ver §11).
+Quiénes somos, cómo trabajamos, por qué low cost no significa chapuza. **Sin datos laborales ni fotos hasta que Edu lo confirme** (`TODO(edu)`, ver §11).
 
 ### 7.6 Contacto (`/contacto/`) y Gracias (`/gracias/`)
 Formulario completo (§9.4) + email + WhatsApp. `/gracias/` confirma recepción, dice en cuánto se responde (`TODO(edu)`) y enlaza a casos.
@@ -475,7 +475,7 @@ Orden de ejecución; cada fase termina con PR y revisión de Edu.
 | # | Tema | Por qué importa |
 |---|------|-----------------|
 | 1 | **Titular legal y NIF** | La LSSI obliga a publicar en el aviso legal el nombre, NIF, domicilio y email de quien ofrece servicios en la web. Sin alta de autónomo no hay titular → la web puede estar en `preview` pero **no en abierto**. Ojo con el domicilio: si no quieres publicar tu casa, estudia un domicilio profesional. Revísalo con un gestor. |
-| 2 | **Contrato con Deloitte** | Una web pública con tu nombre, clientes y servicios es visible para cualquiera. Hasta resolverlo: «Nosotros» sin apellidos, sin LinkedIn y sin mencionar a tu empleador. |
+| 2 | **Datos laborales** | La web no dice dónde trabaja Edu ni su puesto, ni aquí ni en los documentos del repo, que es público. |
 | 3 | **Permisos de clientes** | Por escrito (un email vale) para publicar el caso, las capturas, el logo y el testimonio. El contrato lo modela con `permisos.*`. Mete la cláusula de portfolio y crédito en tus presupuestos a partir de ahora. |
 | 4 | Dominio | Sustituir `DOMINIO` en todo el repo. |
 | 5 | Logo | Hasta entonces, logotipo tipográfico. |
