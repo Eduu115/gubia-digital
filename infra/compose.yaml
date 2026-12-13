@@ -4,7 +4,10 @@ services:
     build:
       context: ../web
     ports:
-      - "8080:80"
+      # 8080 del host ya lo usa otro contenedor. Solo localhost: el público entra por el túnel.
+      - "127.0.0.1:8092:80"
+    depends_on:
+      - gubia-contact
     mem_limit: 64m
     read_only: true
     tmpfs:
@@ -23,6 +26,8 @@ services:
     environment:
       PORT: "8787"
       DB_PATH: /data/leads.sqlite
+    env_file:
+      - ../contact-api/.env
     volumes:
       - gubia-leads:/data
     restart: unless-stopped
@@ -39,3 +44,11 @@ services:
       retries: 3
 volumes:
   gubia-leads:
+
+# Subred fija en 10.x (norma del homelab): los rangos por defecto estan agotados y una
+# red que cogio 192.168.0.0/20 tiro todas las webs. nginx-proxy entra por el nombre
+# (gubia_default), asi que la subred puede cambiar sin tocarlo.
+networks:
+  default:
+    ipam:
+      config: [{subnet: 10.93.0.0/24}]

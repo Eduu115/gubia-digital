@@ -55,8 +55,8 @@ const es = lang === 'es';
       <p>
         {
           es
-            ? 'Low cost no significa chapuza: medimos, cuidamos la accesibilidad y entregamos código y dominio a tu nombre.'
-            : 'Low cost does not mean sloppy: we measure, care about accessibility, and hand over code and domain in your name.'
+            ? 'Cuidamos la accesibilidad. El código de los encargos quedó en manos de quien los pidió.'
+            : 'We care about accessibility. The code from commissioned work stayed with the people who asked for it.'
         }
       </p>
     </div>
@@ -67,6 +67,18 @@ const es = lang === 'es';
       <li>
         <a class="text-verde underline underline-offset-4" href={site.github} rel="noopener">GitHub</a>
       </li>
+      <li>
+        <a class="text-verde underline underline-offset-4" href={site.portfolio} rel="noopener">Portfolio</a>
+      </li>
+      {
+        site.web && (
+          <li>
+            <a class="text-verde underline underline-offset-4" href={site.web} rel="noopener">
+              {es ? 'Web personal' : 'Personal website'}
+            </a>
+          </li>
+        )
+      }
       <li>
         <a class="text-verde underline underline-offset-4" href={`mailto:${site.email}`}>{site.email}</a>
       </li>

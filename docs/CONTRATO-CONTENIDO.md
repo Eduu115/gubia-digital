@@ -361,7 +361,7 @@ En seis semanas, los pedidos por WhatsApp pasaron de 3 a 11 por semana.
 | `publicar` | booleano | ✅ | |
 | `destacado` | booleano | | En la landing, en grande. |
 | `orden` | entero | | Por defecto `100`. |
-| `estado` | `produccion` \| `desarrollo` \| `pausado` \| `archivado` | ✅ | |
+| `estado` | `produccion` \| `continuo` \| `desarrollo` \| `pausado` \| `archivado` | ✅ | `continuo`: publicado y en evolución («Desarrollo continuo»). |
 | `tipo` | `producto` \| `herramienta` \| `experimento` \| `open-source` | ✅ | |
 | `tagline` | `{es, en}` | ✅ | ≤ 90 caracteres. |
 | `rol` | `{es, en}` | ✅ | «Diseño, backend y despliegue». |

@@ -32,7 +32,7 @@ function injectContentRefs() {
 }
 
 export default defineConfig({
-  site: 'https://gubiadigital.example', // TODO(edu): dominio real
+  site: 'https://gubiadigital.es',
   output: 'static',
   integrations: [
     mdx(),

@@ -1,0 +1,27 @@
+nombre: "authz-snapshot"
+publicar: true
+destacado: true
+orden: 2
+estado: continuo
+tipo: open-source
+tagline:
+  es: "Quién puede llamar a cada endpoint, revisado en cada cambio"
+  en: "Who can call each endpoint, reviewed on every change"
+rol:
+  es: "Diseño, desarrollo y publicación en Maven Central"
+  en: "Design, development and publishing to Maven Central"
+# Mes en que se creó el repo público.
+fechaInicio: "2026-12"
+stack: [Java 17, Spring Security, JUnit 5, Maven]
+enlaces:
+  repo: "https://github.com/Eduu115/authz-snapshot"
+portada: ./img/portada.webp
+cifras:
+  - valor: "7"
+    etiqueta:
+      es: "tipos de aviso de seguridad"
+      en: "kinds of security finding"
+  - valor: "3"
+    etiqueta:
+      es: "versiones de Spring Security probadas"
+      en: "Spring Security versions tested"

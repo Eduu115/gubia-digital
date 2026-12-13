@@ -1,0 +1,21 @@
+---
+titulo: "authz-snapshot, la matriz de acceso de Spring Security"
+resumen: "Librería de tests que calcula quién puede llamar a cada endpoint y hace fallar el build cuando eso cambia sin revisarlo."
+descripcionSeo: "authz-snapshot: matriz de acceso para Spring Security, guardada en git y revisada en cada cambio. Librería de Eduardo Serrano."
+---
+
+## Qué es
+
+authz-snapshot es una extensión de JUnit para aplicaciones con Spring Security. Calcula, para cada endpoint y cada rol, si la llamada se permite, se deniega o depende de quién la haga, y lo guarda como una tabla en un fichero Markdown dentro del repositorio.
+
+Si un cambio abre o cierra un endpoint, la tabla cambia, la diferencia aparece en la revisión del código y el build falla hasta que alguien la acepta.
+
+## Cómo decide
+
+Usa dos fuentes que no dependen una de otra: los componentes de autorización reales de Spring Security y una lectura de las reglas configuradas. Cuando no coinciden, la celda se marca para revisar en lugar de adivinar.
+
+Además avisa de siete tipos de problema, como escrituras abiertas a usuarios anónimos o reglas que no se aplican a ningún endpoint. Los avisos aceptados quedan en un fichero con su justificación.
+
+## Estado
+
+La versión candidata 0.1.0-RC1 está publicada en Maven Central. API Arena la usa en todos sus servicios, y esa prueba ya ha servido para corregir la librería antes de la 0.1.0.
